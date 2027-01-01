@@ -1,0 +1,1 @@
+import {storeConfig} from '../config/store';export default function BrandLogo(){return <a href="#" className="brand"><span className="brand-mark">{storeConfig.logoUrl?<img src={storeConfig.logoUrl} alt={storeConfig.name}/>:storeConfig.monogram}</span><span className="brand-copy"><strong>{storeConfig.name}</strong><small>{storeConfig.handle}</small></span></a>}
